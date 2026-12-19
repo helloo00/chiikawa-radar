@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-19T17:01:02Z",
+ "generated_at": "2026-12-19T21:15:12Z",
  "items": [
+  {
+   "id": "a43df8d47d0324eb",
+   "type": "restock",
+   "title": "【中古商品の新入荷情報】ちいかわ 「ちいかわ なんか小さくてかわいいやつ」 ぬーどるストッパーフィギュア-合格ラーメン-が入荷されました。  駿河屋で詳細を見る  価格⇒￥1,980 税込  #フリュー  [PR]",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": "フィギュア",
+   "date": "2026-12-19T20:15:07Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:wdiprzfxvbd3t7vr25huvl2a/post/3n52d62wbgm3e",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
+  {
+   "id": "84e8d804b0cdf688",
+   "type": "news",
+   "title": "ジャンフェスの物販がちいかわと同じレベルだと‼️ やはり人気コンテンツの物販は事前に買えやね🤔",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-19T17:44:28Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:s57xiybpxcg3v7qz4nvuggpd/post/3n522qm5plk2a",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
   {
    "id": "3a7dcdcf2cf6053e",
    "type": "sighting",
@@ -2970,36 +3000,6 @@
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
-  },
-  {
-   "id": "b3a1e2c804158857",
-   "type": "kuji",
-   "title": "エニマイくじはどこも完売でご縁がなかったけど、ちいかわまんは買えた😀 ちいちゃんシワシワでお顔が薄いけど😅",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": "エニマイくじ",
-   "date": "2026-12-13T12:20:21Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:tvoxkyhygeevpbp2mtikgltk/post/3n4kftjakns25",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
-  },
-  {
-   "id": "517ef8b5f9b19b8c",
-   "type": "kuji",
-   "title": "ちいかわエニマイくじも引きたかったけどラスワン狙いすぎて逆に、買えなかった。ていうか夜には完売してた",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": "エニマイくじ",
-   "date": "2026-12-13T08:39:56Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:semwosx6ywnhbxdzvemxmviw/post/3n4jzjfckn22k",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
   }
  ]
 }
