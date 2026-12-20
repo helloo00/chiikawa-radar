@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-20T20:02:58Z",
+ "generated_at": "2026-12-20T23:32:13Z",
  "items": [
+  {
+   "id": "6b54f6747409ddb1",
+   "type": "event",
+   "title": "🗼駅ちいかわクリニックのポップアップたくさをあって良かった。ほんとぼっちゃりシリーズが好きすぎる…",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-20T22:17:29Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:52szouglsdhoqxp7oghqpnxe/post/3n552hpqfcc2g",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
+  {
+   "id": "094276d12862152d",
+   "type": "news",
+   "title": "ちいかわどこが使えるのか戦争、節分を勝ち取ったのはセブンイレブン、か",
+   "summary": null,
+   "chain": "セブン-イレブン",
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-20T22:03:41Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:kcssesrcjdsyapb2yp54344c/post/3n54zp2fadc2g",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.6
+  },
   {
    "id": "20071ed2ca702f65",
    "type": "news",
@@ -2970,36 +3000,6 @@
    "latitude": 35.6985621,
    "longitude": 139.7716645,
    "confidence": 0.6
-  },
-  {
-   "id": "0ecf5e012e5a4558",
-   "type": "restock",
-   "title": "ありがとうです😆 今回うちの周りのセブンは朝の早い段階でどこも瞬殺だったみたいで… 3回限定の所が残ってたけど、ラスワン狙いで行った1時間後にはもう無くなってました。 今年のちいかわ人気、本当にやばいですね😱 干し柿も欲しかったので、再入荷あったらひきたいです！",
-   "summary": null,
-   "chain": "セブン-イレブン",
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-14T14:25:48Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:vtfpzbaahklcnmesip25tbam/post/3n4n5crecyk22",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.6
-  },
-  {
-   "id": "d79d78118504a0cc",
-   "type": "news",
-   "title": "へへ♡プリャかわちぃ😍🥰  それにしてもちいかわクリニック🏥はいつ買えるのだろうか…🤣  🌰まんじゅうパイセンの採血💉カッケ〜〜😍😍(血管細いのでベテランのナースさんまぢ神🥹😇✨)",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-14T13:04:08Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:lekpebx5377o52ict6beqwvr/post/3n4myqq3cks2s",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
   }
  ]
 }
