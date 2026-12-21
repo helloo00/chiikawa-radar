@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-21T15:13:01Z",
+ "generated_at": "2026-12-21T23:00:15Z",
  "items": [
+  {
+   "id": "07d697b684a5932d",
+   "type": "event",
+   "title": "そしてその次の休みでは、ポップアップに当日当選したんで画像一枚目のグッズ買えた〜！ 後で動画あげるけど、回るうさぎ楽し過ぎワロタ。  2枚目は、横浜行った友人からの土産＋友人のマッマからのプレゼントのメガネ拭き！ ちいかわ焼きもボリュームあって美味やった〜！",
+   "summary": null,
+   "chain": null,
+   "area": "横浜",
+   "itemName": null,
+   "date": "2026-12-21T18:20:57Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:kg5y5pqgyrhwzp3gyt62zdwg/post/3n575pou3es25",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
+  {
+   "id": "ca31c1161200f707",
+   "type": "restock",
+   "title": "セブンのちいかわケーキは予約分かんばいしてるんだけど店舗によっては1つだけクリスマス当日入荷する場合もあります(絶対ではない)",
+   "summary": null,
+   "chain": "セブン-イレブン",
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-21T17:31:50Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:pc2oj66ahege7gzslxbkupjh/post/3n572xukkb22m",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.6
+  },
   {
    "id": "e2611e219084a90f",
    "type": "news",
@@ -2970,36 +3000,6 @@
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
-  },
-  {
-   "id": "891c22a137590f7d",
-   "type": "news",
-   "title": "初めてボンドロのちいかわのやつ売ってるの見た！御三家だったけども🥹",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-15T09:12:11Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:w4l4nfp5us5clury7cqpx6e6/post/3n4p4avjuf22x",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
-  },
-  {
-   "id": "1370f0c526355aab",
-   "type": "news",
-   "title": "MAX魔羅の公式サイト見てため息ついてるちいかわ族です　草むしりと討伐ではとても買えない　仲良くしてください",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-15T08:12:31Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:t3lexcywvs3twbkko7ouog22/post/3n4oyw77rls25",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
   }
  ]
 }
