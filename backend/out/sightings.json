@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-25T00:13:29Z",
+ "generated_at": "2026-12-25T05:59:19Z",
  "items": [
+  {
+   "id": "9262019025261718",
+   "type": "news",
+   "title": "職場のビルにあるセブンだからそのビルの社員しか買わないセブンの為、わりかし普段からもちいかわ系のもの買ってきてくれるんだけどケーキは難しいかなって思ってたら買えてオフィスの冷蔵庫に保管してくれてたらしい…食べたかったので幸😭 しかも今日は大きい方のちいケーキも売られてたらしく……",
+   "summary": null,
+   "chain": "セブン-イレブン",
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-25T04:14:15Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:kiub2tqvityyp64d7vawhji6/post/3n5hqbdqltk27",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.6
+  },
+  {
+   "id": "3f0504ab701537d2",
+   "type": "event",
+   "title": "【本日発売】ちいかわのプラモデル「ちいプラ」  ちいかわと自転車 1,650円 ハチワレと自転車 1,980円（二輪自転車もセット）  ちいかわマーケットは今日の昼に見たら2つともまだ買えた！届くのは今日から順次 POP UP STOREでも今日から順次販売、1会計で各1点まで…",
+   "summary": null,
+   "chain": "ちいかわらんど",
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-25T02:49:40Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:76kzhhx6gorviehunm22oh6i/post/3n5hlk46j4u2o",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.6
+  },
+  {
+   "id": "7cc2439753f383c4",
+   "type": "event",
+   "title": "最寄りのショッピングモールでやってるちいかわPOP UP STOREに、カニちゃんとシーサーのマスコットが入荷してた！！🥹💖 まだ持っていなかったので、無事お迎えしてきました！✨ ステッカーもあって嬉しい〜！！😍 思いがけない出会いに大満足🥰💕",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": "マスコット",
+   "date": "2026-12-25T02:42:35Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:4wob536xrdpwxjp6drnpq4bl/post/3n5hl5gbsd22g",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
   {
    "id": "0cd1ad896e7c7ba2",
    "type": "sighting",
@@ -2955,51 +3000,6 @@
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
-  },
-  {
-   "id": "7dbdf6c91d3382b6",
-   "type": "restock",
-   "title": "やったー　ちいかわのポシェットが再入荷して、👦に見せたら使うっていうからポチった🐻",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-17T09:39:59Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:t3lexcywvs3twbkko7ouog22/post/3n4u6qh4id22b",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
-  },
-  {
-   "id": "83ed2d015a31e1fe",
-   "type": "restock",
-   "title": "ちいかわ再入荷のこれほしすぎるけど送料のが高くなる問題がよ…",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-17T09:32:26Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:7gzz5zwit5whkmutj7bcczy5/post/3n4u6cwesds2j",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
-  },
-  {
-   "id": "dc4f753dc8e56c9a",
-   "type": "release",
-   "title": "ちいかわ アニメ『ちいかわ』 デジタルスケール2kg（ちいかわ・ハチワレ・うさぎ)",
-   "summary": "販売元: ドリテック タイプ: 調理道具 価格: 3300 かわいいアニメちいかわデザインのデジタルスケール！ 起動して約2秒！しっかりはかれる2kg計。 立てて置くこともできる、収納に便利なコンパクトサイズ。 オートパワーオフの省エネ設計で、電池の消耗もお知らせします。 「0 SETボタン」で容器の重さを差し引いたり、材料別の追加計量もかんたん。 本体裏に滑り止めがついているので、安定してお使いいただけます。 重量値の誤差を解消する地域重量調整機能つき！ サイズ（約）：H29×W98×D148mm 電源：単4形乾電池×2個（動作確認用） 計量範囲：0～2000g 最小表示：1g 安定所要時間：約2秒 オートパワーオフ：約4分 画面サイズ：約50×23mm 重さ（約）：178g 材質：ABS樹脂 製造地：中国",
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-17T09:01:49Z",
-   "sourceName": "ちいかわマーケット",
-   "sourceURL": "https://chiikawamarket.jp/products/4536117053555",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.85
   }
  ]
 }
