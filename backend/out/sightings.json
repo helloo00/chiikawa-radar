@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-25T13:42:51Z",
+ "generated_at": "2026-12-25T19:49:00Z",
  "items": [
+  {
+   "id": "5fc53e72f1a8c83b",
+   "type": "news",
+   "title": "𝑀𝑒𝑟𝑟𝑦 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠🎅🎄  チキン美味しい…な!!  ちいかわケーキ(小)も買えて良かった～ とっても美味でした😋🧀🎂  #クリスマス #ちいかわ",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-25T14:46:28Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:hgfd2gmjtmrhfca5mhmjczuh/post/3n5itltqlhs27",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
   {
    "id": "d9828d8bac879576",
    "type": "restock",
@@ -2985,21 +3000,6 @@
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
-  },
-  {
-   "id": "bfb47163ce421237",
-   "type": "news",
-   "title": "明日早起きできたらちいかわエコバッグ売ってるか見に行きたいけどもう出てるとこあるらしいし駆逐されてるか…",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-17T16:19:18Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:so7kdvn2l5onsuy25qv6mniq/post/3n4uv2hhpb22z",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
   }
  ]
 }
