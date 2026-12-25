@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-25T19:49:00Z",
+ "generated_at": "2026-12-25T23:58:25Z",
  "items": [
+  {
+   "id": "071fe18ec1eeefda",
+   "type": "news",
+   "title": "「ケーキは１個だけ」って、１ホールでもいいですか？  セブンの「ちいかわ ふわふわクリスマスケーキ」🎄  ムースはふわっ、クッキーはサクッ！ 甘さ控えめなのに、チーズのコクは濃厚！  ひとりで１ホール完食したのに、 もうひと口食べたくなりました～。  #ちいかわ #セブンイレブ…",
+   "summary": null,
+   "chain": "セブン-イレブン",
+   "area": null,
+   "itemName": "クッキー",
+   "date": "2026-12-25T21:43:14Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:oz6vqefdoh4l5ltgervabzew/post/3n5jkv36eys2x",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.6
+  },
   {
    "id": "5fc53e72f1a8c83b",
    "type": "news",
@@ -2982,21 +2997,6 @@
    "date": "2026-12-17T18:42:56Z",
    "sourceName": "Bluesky",
    "sourceURL": "https://bsky.app/profile/did:plc:tlqnyai4e3djb2iy624nhv6v/post/3n4v53cwmns2a",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.6
-  },
-  {
-   "id": "86d071b9b39d6972",
-   "type": "news",
-   "title": "🟧 メルカリ：即売れ商品（出品24h内にSOLD！）  『ちいかわ 中華まん風収納ケース付き オリジナルエコバッグ セブンイレブン』 💰2,280  コレクターは詳細画像で要チェックです！ https://jp.mercari.com/item/m33229015405?afi…",
-   "summary": null,
-   "chain": "セブン-イレブン",
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-17T16:20:27Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:7boyxwra7qcy3bwzcos6fb3u/post/3n4uv4jogfo2y",
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
