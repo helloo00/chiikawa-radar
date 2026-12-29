@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-29T12:29:29Z",
+ "generated_at": "2026-12-29T21:11:21Z",
  "items": [
+  {
+   "id": "a5726e3f0d99d133",
+   "type": "news",
+   "title": "夕方フリー入場になってたから、仕事納めた足でちいかわベーカリー駆け込んだ。 サイズ的に食パン食べ切れないからグッズしか買えなかったのはちょっと心残り。",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-29T13:13:41Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:tfjhlm4l7wfle3wqy2k6orpc/post/3n5sqbm4d6c2t",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
   {
    "id": "08a8984ca77af8c2",
    "type": "news",
@@ -2985,21 +3000,6 @@
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
-  },
-  {
-   "id": "67a811ed376d9bd7",
-   "type": "event",
-   "title": "【レポート】「ちいかわぽけっと」第5弾ポップアップ明日開幕\r \r 白雪姫になっちゃったちいかわやハチワレが会場を彩る（会場写真42枚）\r https://natalie.mu/comic/news/703626?utm_source=bluesky&utm_medium=soc…",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": null,
-   "date": "2026-12-18T10:37:12Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:5ttg43yfww3kidboxtclpxct/post/3n4wsfubkd22f",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
   }
  ]
 }
