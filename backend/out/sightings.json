@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-28T18:59:09Z",
+ "generated_at": "2026-12-29T02:56:50Z",
  "items": [
+  {
+   "id": "928f2c080d54a7b6",
+   "type": "restock",
+   "title": "【ガチャガチャ・ガシャポン設置場所・入荷情報】 2026年12月 第4週発売 ちいかわ マカロンミラーチャーム 🔗 商品の詳細  本物のマカロンみたいなふっくらした形と淡い色合いがたまらないね…🫶✨  【神奈川】 ガシャポンバンダイオフィシャルショップ横浜ワールドポーターズ店 …",
+   "summary": null,
+   "chain": "イオン",
+   "area": "横浜",
+   "itemName": "ガシャポン",
+   "date": "2026-12-29T02:03:37Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:xdbb27j7eoxk35iasut3ubnv/post/3n5rktidztt2c",
+   "latitude": 35.4302675,
+   "longitude": 139.5614142,
+   "confidence": 0.6
+  },
   {
    "id": "5784533153ad4122",
    "type": "news",
@@ -2982,21 +2997,6 @@
    "date": "2026-12-18T04:13:24Z",
    "sourceName": "Bluesky",
    "sourceURL": "https://bsky.app/profile/did:plc:atdye7j2hifodkztavlkobmn/post/3n4w4xesf4k2m",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.4
-  },
-  {
-   "id": "830068ec71652168",
-   "type": "restock",
-   "title": "モモンガのベーカリーマスコットが 再入荷されればらちいかわグッズ欲は 満たされるかも🥰🥰",
-   "summary": null,
-   "chain": null,
-   "area": null,
-   "itemName": "マスコット",
-   "date": "2026-12-18T03:52:09Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:n6oft4ne3jjryazwnxsghjbv/post/3n4w3reolhc2e",
    "latitude": null,
    "longitude": null,
    "confidence": 0.4
