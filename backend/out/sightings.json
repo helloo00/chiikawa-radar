@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-30T23:41:12Z",
+ "generated_at": "2026-12-31T01:01:12Z",
  "items": [
+  {
+   "id": "efdf208d5eca9a15",
+   "type": "event",
+   "title": "2026年振り返り 1月、スンスンのポップアップ行ってグッズ爆買いハマる 2月、RIP SLYMEとDragon Ashとの対バンで初めて1人遠征 3月、RIP SLYMEを見るために友だちと遠征、泣いた、ちいかわパークで1人はしゃぐ 4月、無職になる、AKIRA全巻読む 5月…",
+   "summary": null,
+   "chain": null,
+   "area": null,
+   "itemName": null,
+   "date": "2026-12-30T23:47:21Z",
+   "sourceName": "Bluesky",
+   "sourceURL": "https://bsky.app/profile/did:plc:oiqt6sdvftuu7cdvzorbdczi/post/3n5we5mkw4c2e",
+   "latitude": null,
+   "longitude": null,
+   "confidence": 0.4
+  },
   {
    "id": "8ec5460df0b43098",
    "type": "restock",
@@ -2982,21 +2997,6 @@
    "date": "2026-12-18T16:50:58Z",
    "sourceName": "Bluesky",
    "sourceURL": "https://bsky.app/profile/did:plc:7boyxwra7qcy3bwzcos6fb3u/post/3n4xhc5j6ke2s",
-   "latitude": null,
-   "longitude": null,
-   "confidence": 0.6
-  },
-  {
-   "id": "54a3c7a677235832",
-   "type": "news",
-   "title": "🟧 メルカリ：即売れ商品（出品24h内にSOLD！）  『ちいかわ カフェカップポーチ セブンイレブン限定』 💰3,500  コレクターは詳細画像で要チェックです！ https://jp.mercari.com/item/m74785955647?afid=4763786188…",
-   "summary": null,
-   "chain": "セブン-イレブン",
-   "area": null,
-   "itemName": "ポーチ",
-   "date": "2026-12-18T16:32:22Z",
-   "sourceName": "Bluesky",
-   "sourceURL": "https://bsky.app/profile/did:plc:7boyxwra7qcy3bwzcos6fb3u/post/3n4xgauadnz2y",
    "latitude": null,
    "longitude": null,
    "confidence": 0.6
